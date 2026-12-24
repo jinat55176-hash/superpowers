@@ -1,0 +1,41 @@
+{
+  "name": "segment-zero",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "timing": "node tools/make_timing.mjs",
+    "scratch": "python3 tools/scratch_voice.py && node tools/make_timing.mjs --aligned out/audio/voice_words.json",
+    "studio": "remotion studio",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.ts",
+    "still": "remotion still src/index.ts Short out/still.png --frame=60",
+    "look:metal": "remotion still src/index.ts MetalTest out/look_metal.png --frame=0",
+    "look:crowd": "remotion still src/index.ts CrowdTest out/look_crowd.png --frame=40",
+    "render:test": "remotion render src/index.ts Short out/test_540.mp4 --scale=0.5 --muted --crf=20",
+    "render:final": "remotion render src/index.ts Short out/raw_1080.mp4 --muted --crf=16",
+    "audio": "python3 tools/audio_mix.py",
+    "mux:test": "python3 tools/mux.py out/test_540.mp4 out/preview_540.mp4",
+    "mux:final": "python3 tools/mux.py out/raw_1080.mp4 out/final_1080_40.mp4",
+    "qa:test": "python3 tools/qa.py out/preview_540.mp4 --profile test",
+    "qa:final": "python3 tools/qa.py out/final_1080_40.mp4 --profile final",
+    "qa:face": "remotion render src/index.ts FaceTest out/face --sequence --image-format=png --scale=0.5 && python3 tools/qa_face.py out/face",
+    "sheet": "python3 tools/contact_sheet.py out/preview_540.mp4 out/contact_sheet.jpg"
+  },
+  "dependencies": {
+    "@fontsource/alfa-slab-one": "5.3.1",
+    "@fontsource/montserrat": "5.3.1",
+    "@remotion/cli": "4.0.551",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.551",
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.8",
+    "@types/react": "18.3.33",
+    "@types/three": "0.170.0",
+    "cmu-pronouncing-dictionary": "3.0.0",
+    "typescript": "5.9.3"
+  }
+}

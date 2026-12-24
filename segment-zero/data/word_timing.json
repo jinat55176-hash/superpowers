@@ -1,0 +1,4507 @@
+{
+ "fps": 40,
+ "speakers": {
+  "1": "clock",
+  "2": "clock",
+  "3": "clock",
+  "4": "clock",
+  "5": "clock",
+  "6": "clock",
+  "7": "clock",
+  "8": "clock",
+  "9": "clock",
+  "10": "clock",
+  "11": "clock",
+  "12": "clock",
+  "13": "clock",
+  "14": "clock",
+  "15": "clock",
+  "16": "clock"
+ },
+ "duration": 60.05,
+ "frames": 2402,
+ "source": "aligned",
+ "cues": [
+  {
+   "word": "thinks",
+   "type": "sign",
+   "value": "DEAD?",
+   "line": 1,
+   "wordId": 3,
+   "start": 0.616
+  },
+  {
+   "word": "isn't",
+   "type": "look",
+   "value": "camera",
+   "line": 2,
+   "wordId": 9,
+   "start": 2.646
+  },
+  {
+   "word": "takes",
+   "type": "clock",
+   "value": "angry",
+   "line": 3,
+   "wordId": 22,
+   "start": 7.418
+  },
+  {
+   "word": "personally.",
+   "type": "sign",
+   "value": "HMM.",
+   "line": 3,
+   "wordId": 26,
+   "start": 9.135
+  },
+  {
+   "word": "locomotives",
+   "type": "exhaust",
+   "line": 4,
+   "wordId": 31,
+   "start": 11.2
+  },
+  {
+   "word": "light",
+   "type": "light_on",
+   "sfx": "tick",
+   "line": 5,
+   "wordId": 47,
+   "start": 16.372
+  },
+  {
+   "word": "alarm",
+   "type": "alarm_on",
+   "sfx": "bell",
+   "line": 6,
+   "wordId": 55,
+   "start": 19.416
+  },
+  {
+   "word": "brakes",
+   "type": "brake",
+   "sfx": "brake",
+   "line": 7,
+   "wordId": 66,
+   "start": 23.415
+  },
+  {
+   "word": "So",
+   "type": "calm",
+   "line": 8,
+   "wordId": 72,
+   "start": 25.622
+  },
+  {
+   "word": "night",
+   "type": "exhaust",
+   "line": 8,
+   "wordId": 74,
+   "start": 26.038
+  },
+  {
+   "word": "alive.",
+   "type": "sign",
+   "value": "ALIVE?",
+   "line": 9,
+   "wordId": 92,
+   "start": 31.98
+  },
+  {
+   "word": "pulls",
+   "type": "throttle",
+   "sfx": "clank",
+   "line": 10,
+   "wordId": 94,
+   "start": 32.935
+  },
+  {
+   "word": "relaxes.",
+   "type": "sign",
+   "value": "ALIVE.",
+   "line": 10,
+   "wordId": 99,
+   "start": 34.571
+  },
+  {
+   "word": "blows",
+   "type": "horn",
+   "sfx": "horn",
+   "line": 11,
+   "wordId": 101,
+   "start": 35.674
+  },
+  {
+   "word": "relaxes.",
+   "type": "sign",
+   "value": "STILL ALIVE.",
+   "line": 11,
+   "wordId": 106,
+   "start": 37.413
+  },
+  {
+   "word": "blinks.",
+   "type": "slow_blink",
+   "line": 12,
+   "wordId": 108,
+   "start": 38.515
+  },
+  {
+   "word": "not",
+   "type": "sign",
+   "value": "NO.",
+   "line": 12,
+   "wordId": 112,
+   "start": 40.001
+  },
+  {
+   "word": "minus",
+   "type": "gauge",
+   "value": -40,
+   "line": 13,
+   "wordId": 116,
+   "start": 41.874
+  },
+  {
+   "word": "close.",
+   "type": "sleep",
+   "line": 13,
+   "wordId": 124,
+   "start": 44.516
+  },
+  {
+   "word": "Light.",
+   "type": "light_on",
+   "sfx": "tick",
+   "line": 14,
+   "wordId": 125,
+   "start": 45.331
+  },
+  {
+   "word": "Alarm.",
+   "type": "alarm_on",
+   "sfx": "bell",
+   "line": 14,
+   "wordId": 126,
+   "start": 46.048
+  },
+  {
+   "word": "Brakes.",
+   "type": "brake",
+   "sfx": "brake",
+   "line": 14,
+   "wordId": 127,
+   "start": 46.912
+  },
+  {
+   "word": "opens",
+   "type": "wake",
+   "line": 15,
+   "wordId": 137,
+   "start": 50.679
+  },
+  {
+   "word": "presses",
+   "type": "button",
+   "sfx": "click",
+   "line": 15,
+   "wordId": 142,
+   "start": 52.698
+  },
+  {
+   "word": "whispers:",
+   "type": "calm",
+   "line": 16,
+   "wordId": 149,
+   "start": 54.995
+  },
+  {
+   "word": "late.",
+   "type": "sign",
+   "value": "LATE!",
+   "line": 16,
+   "wordId": 153,
+   "start": 56.991
+  },
+  {
+   "word": "Comment",
+   "type": "end_card",
+   "value": "COMMENT ALIVE",
+   "line": 16,
+   "wordId": 154,
+   "start": 57.678
+  }
+ ],
+ "words": [
+  {
+   "id": 1,
+   "line": 1,
+   "text": "This",
+   "start": 0.05,
+   "end": 0.27,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 0.05,
+     "end": 0.107
+    },
+    {
+     "v": "EE",
+     "start": 0.107,
+     "end": 0.213
+    },
+    {
+     "v": "EE",
+     "start": 0.213,
+     "end": 0.27
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "line": 1,
+   "text": "train",
+   "start": 0.27,
+   "end": 0.616,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 0.27,
+     "end": 0.341
+    },
+    {
+     "v": "OO",
+     "start": 0.341,
+     "end": 0.412
+    },
+    {
+     "v": "EE",
+     "start": 0.412,
+     "end": 0.545
+    },
+    {
+     "v": "EE",
+     "start": 0.545,
+     "end": 0.616
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "line": 1,
+   "text": "thinks",
+   "start": 0.616,
+   "end": 1.067,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 0.616,
+     "end": 0.693
+    },
+    {
+     "v": "EE",
+     "start": 0.693,
+     "end": 0.837
+    },
+    {
+     "v": "EE",
+     "start": 0.837,
+     "end": 0.913
+    },
+    {
+     "v": "AA",
+     "start": 0.913,
+     "end": 0.99
+    },
+    {
+     "v": "EE",
+     "start": 0.99,
+     "end": 1.067
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "line": 1,
+   "text": "its",
+   "start": 1.067,
+   "end": 1.32,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 1.067,
+     "end": 1.189
+    },
+    {
+     "v": "EE",
+     "start": 1.189,
+     "end": 1.255
+    },
+    {
+     "v": "EE",
+     "start": 1.255,
+     "end": 1.32
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "line": 1,
+   "text": "driver",
+   "start": 1.32,
+   "end": 1.694,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 1.32,
+     "end": 1.375
+    },
+    {
+     "v": "OO",
+     "start": 1.375,
+     "end": 1.431
+    },
+    {
+     "v": "AA",
+     "start": 1.431,
+     "end": 1.535
+    },
+    {
+     "v": "FV",
+     "start": 1.535,
+     "end": 1.59
+    },
+    {
+     "v": "OO",
+     "start": 1.59,
+     "end": 1.694
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "line": 1,
+   "text": "is",
+   "start": 1.694,
+   "end": 1.843,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 1.694,
+     "end": 1.791
+    },
+    {
+     "v": "EE",
+     "start": 1.791,
+     "end": 1.843
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "line": 1,
+   "text": "dead.",
+   "start": 1.843,
+   "end": 2.216,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 1.843,
+     "end": 1.939
+    },
+    {
+     "v": "EE",
+     "start": 1.939,
+     "end": 2.12
+    },
+    {
+     "v": "EE",
+     "start": 2.12,
+     "end": 2.216
+    }
+   ]
+  },
+  {
+   "id": 8,
+   "line": 2,
+   "text": "He",
+   "start": 2.514,
+   "end": 2.646,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 2.514,
+     "end": 2.56
+    },
+    {
+     "v": "EE",
+     "start": 2.56,
+     "end": 2.646
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "line": 2,
+   "text": "isn't.",
+   "start": 2.646,
+   "end": 3.234,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 2.646,
+     "end": 2.809
+    },
+    {
+     "v": "EE",
+     "start": 2.809,
+     "end": 2.896
+    },
+    {
+     "v": "AA",
+     "start": 2.896,
+     "end": 3.06
+    },
+    {
+     "v": "EE",
+     "start": 3.06,
+     "end": 3.147
+    },
+    {
+     "v": "EE",
+     "start": 3.147,
+     "end": 3.234
+    }
+   ]
+  },
+  {
+   "id": 10,
+   "line": 2,
+   "text": "He",
+   "start": 3.414,
+   "end": 3.564,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 3.414,
+     "end": 3.466
+    },
+    {
+     "v": "EE",
+     "start": 3.466,
+     "end": 3.564
+    }
+   ]
+  },
+  {
+   "id": 11,
+   "line": 2,
+   "text": "just",
+   "start": 3.564,
+   "end": 3.884,
+   "visemes": [
+    {
+     "v": "OO",
+     "start": 3.564,
+     "end": 3.63
+    },
+    {
+     "v": "AA",
+     "start": 3.63,
+     "end": 3.753
+    },
+    {
+     "v": "EE",
+     "start": 3.753,
+     "end": 3.818
+    },
+    {
+     "v": "EE",
+     "start": 3.818,
+     "end": 3.884
+    }
+   ]
+  },
+  {
+   "id": 12,
+   "line": 2,
+   "text": "hasn't",
+   "start": 3.884,
+   "end": 4.353,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 3.884,
+     "end": 3.945
+    },
+    {
+     "v": "AA",
+     "start": 3.945,
+     "end": 4.058
+    },
+    {
+     "v": "EE",
+     "start": 4.058,
+     "end": 4.119
+    },
+    {
+     "v": "AA",
+     "start": 4.119,
+     "end": 4.232
+    },
+    {
+     "v": "EE",
+     "start": 4.232,
+     "end": 4.292
+    },
+    {
+     "v": "EE",
+     "start": 4.292,
+     "end": 4.353
+    }
+   ]
+  },
+  {
+   "id": 13,
+   "line": 2,
+   "text": "touched",
+   "start": 4.353,
+   "end": 4.781,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 4.353,
+     "end": 4.441
+    },
+    {
+     "v": "AA",
+     "start": 4.441,
+     "end": 4.605
+    },
+    {
+     "v": "OO",
+     "start": 4.605,
+     "end": 4.693
+    },
+    {
+     "v": "EE",
+     "start": 4.693,
+     "end": 4.781
+    }
+   ]
+  },
+  {
+   "id": 14,
+   "line": 2,
+   "text": "anything",
+   "start": 4.781,
+   "end": 5.233,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 4.781,
+     "end": 4.879
+    },
+    {
+     "v": "EE",
+     "start": 4.879,
+     "end": 4.932
+    },
+    {
+     "v": "EE",
+     "start": 4.932,
+     "end": 5.03
+    },
+    {
+     "v": "LTH",
+     "start": 5.03,
+     "end": 5.082
+    },
+    {
+     "v": "EE",
+     "start": 5.082,
+     "end": 5.181
+    },
+    {
+     "v": "EE",
+     "start": 5.181,
+     "end": 5.233
+    }
+   ]
+  },
+  {
+   "id": 15,
+   "line": 2,
+   "text": "for",
+   "start": 5.233,
+   "end": 5.456,
+   "visemes": [
+    {
+     "v": "FV",
+     "start": 5.233,
+     "end": 5.291
+    },
+    {
+     "v": "AA",
+     "start": 5.291,
+     "end": 5.398
+    },
+    {
+     "v": "OO",
+     "start": 5.398,
+     "end": 5.456
+    }
+   ]
+  },
+  {
+   "id": 16,
+   "line": 2,
+   "text": "almost",
+   "start": 5.456,
+   "end": 5.911,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 5.456,
+     "end": 5.566
+    },
+    {
+     "v": "LTH",
+     "start": 5.566,
+     "end": 5.625
+    },
+    {
+     "v": "MBP",
+     "start": 5.625,
+     "end": 5.684
+    },
+    {
+     "v": "OO",
+     "start": 5.684,
+     "end": 5.794
+    },
+    {
+     "v": "EE",
+     "start": 5.794,
+     "end": 5.852
+    },
+    {
+     "v": "EE",
+     "start": 5.852,
+     "end": 5.911
+    }
+   ]
+  },
+  {
+   "id": 17,
+   "line": 2,
+   "text": "a",
+   "start": 5.911,
+   "end": 5.97,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 5.911,
+     "end": 5.97
+    }
+   ]
+  },
+  {
+   "id": 18,
+   "line": 2,
+   "text": "minute.",
+   "start": 5.97,
+   "end": 6.365,
+   "visemes": [
+    {
+     "v": "MBP",
+     "start": 5.97,
+     "end": 6.029
+    },
+    {
+     "v": "EE",
+     "start": 6.029,
+     "end": 6.138
+    },
+    {
+     "v": "EE",
+     "start": 6.138,
+     "end": 6.197
+    },
+    {
+     "v": "AA",
+     "start": 6.197,
+     "end": 6.306
+    },
+    {
+     "v": "EE",
+     "start": 6.306,
+     "end": 6.365
+    }
+   ]
+  },
+  {
+   "id": 19,
+   "line": 3,
+   "text": "And",
+   "start": 6.662,
+   "end": 6.856,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 6.662,
+     "end": 6.756
+    },
+    {
+     "v": "EE",
+     "start": 6.756,
+     "end": 6.806
+    },
+    {
+     "v": "EE",
+     "start": 6.806,
+     "end": 6.856
+    }
+   ]
+  },
+  {
+   "id": 20,
+   "line": 3,
+   "text": "this",
+   "start": 6.856,
+   "end": 7.072,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 6.856,
+     "end": 6.912
+    },
+    {
+     "v": "EE",
+     "start": 6.912,
+     "end": 7.016
+    },
+    {
+     "v": "EE",
+     "start": 7.016,
+     "end": 7.072
+    }
+   ]
+  },
+  {
+   "id": 21,
+   "line": 3,
+   "text": "train",
+   "start": 7.072,
+   "end": 7.418,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 7.072,
+     "end": 7.143
+    },
+    {
+     "v": "OO",
+     "start": 7.143,
+     "end": 7.214
+    },
+    {
+     "v": "EE",
+     "start": 7.214,
+     "end": 7.347
+    },
+    {
+     "v": "EE",
+     "start": 7.347,
+     "end": 7.418
+    }
+   ]
+  },
+  {
+   "id": 22,
+   "line": 3,
+   "text": "takes",
+   "start": 7.418,
+   "end": 7.824,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 7.418,
+     "end": 7.501
+    },
+    {
+     "v": "EE",
+     "start": 7.501,
+     "end": 7.657
+    },
+    {
+     "v": "AA",
+     "start": 7.657,
+     "end": 7.741
+    },
+    {
+     "v": "EE",
+     "start": 7.741,
+     "end": 7.824
+    }
+   ]
+  },
+  {
+   "id": 23,
+   "line": 3,
+   "text": "silence",
+   "start": 7.824,
+   "end": 8.286,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 7.824,
+     "end": 7.884
+    },
+    {
+     "v": "AA",
+     "start": 7.884,
+     "end": 7.995
+    },
+    {
+     "v": "LTH",
+     "start": 7.995,
+     "end": 8.055
+    },
+    {
+     "v": "AA",
+     "start": 8.055,
+     "end": 8.167
+    },
+    {
+     "v": "EE",
+     "start": 8.167,
+     "end": 8.226
+    },
+    {
+     "v": "EE",
+     "start": 8.226,
+     "end": 8.286
+    }
+   ]
+  },
+  {
+   "id": 24,
+   "line": 3,
+   "text": "very,",
+   "start": 8.286,
+   "end": 8.657,
+   "visemes": [
+    {
+     "v": "FV",
+     "start": 8.286,
+     "end": 8.351
+    },
+    {
+     "v": "EE",
+     "start": 8.351,
+     "end": 8.471
+    },
+    {
+     "v": "OO",
+     "start": 8.471,
+     "end": 8.536
+    },
+    {
+     "v": "EE",
+     "start": 8.536,
+     "end": 8.657
+    }
+   ]
+  },
+  {
+   "id": 25,
+   "line": 3,
+   "text": "very",
+   "start": 8.837,
+   "end": 9.135,
+   "visemes": [
+    {
+     "v": "FV",
+     "start": 8.837,
+     "end": 8.889
+    },
+    {
+     "v": "EE",
+     "start": 8.889,
+     "end": 8.986
+    },
+    {
+     "v": "OO",
+     "start": 8.986,
+     "end": 9.038
+    },
+    {
+     "v": "EE",
+     "start": 9.038,
+     "end": 9.135
+    }
+   ]
+  },
+  {
+   "id": 26,
+   "line": 3,
+   "text": "personally.",
+   "start": 9.135,
+   "end": 9.751,
+   "visemes": [
+    {
+     "v": "MBP",
+     "start": 9.135,
+     "end": 9.189
+    },
+    {
+     "v": "OO",
+     "start": 9.189,
+     "end": 9.289
+    },
+    {
+     "v": "EE",
+     "start": 9.289,
+     "end": 9.343
+    },
+    {
+     "v": "AA",
+     "start": 9.343,
+     "end": 9.443
+    },
+    {
+     "v": "EE",
+     "start": 9.443,
+     "end": 9.497
+    },
+    {
+     "v": "AA",
+     "start": 9.497,
+     "end": 9.597
+    },
+    {
+     "v": "LTH",
+     "start": 9.597,
+     "end": 9.651
+    },
+    {
+     "v": "EE",
+     "start": 9.651,
+     "end": 9.751
+    }
+   ]
+  },
+  {
+   "id": 27,
+   "line": 4,
+   "text": "You",
+   "start": 10.049,
+   "end": 10.171,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 10.049,
+     "end": 10.091
+    },
+    {
+     "v": "OO",
+     "start": 10.091,
+     "end": 10.171
+    }
+   ]
+  },
+  {
+   "id": 28,
+   "line": 4,
+   "text": "see,",
+   "start": 10.171,
+   "end": 10.495,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 10.171,
+     "end": 10.284
+    },
+    {
+     "v": "EE",
+     "start": 10.284,
+     "end": 10.495
+    }
+   ]
+  },
+  {
+   "id": 29,
+   "line": 4,
+   "text": "many",
+   "start": 10.675,
+   "end": 10.94,
+   "visemes": [
+    {
+     "v": "MBP",
+     "start": 10.675,
+     "end": 10.721
+    },
+    {
+     "v": "EE",
+     "start": 10.721,
+     "end": 10.808
+    },
+    {
+     "v": "EE",
+     "start": 10.808,
+     "end": 10.854
+    },
+    {
+     "v": "EE",
+     "start": 10.854,
+     "end": 10.94
+    }
+   ]
+  },
+  {
+   "id": 30,
+   "line": 4,
+   "text": "real",
+   "start": 10.94,
+   "end": 11.2,
+   "visemes": [
+    {
+     "v": "OO",
+     "start": 10.94,
+     "end": 11.007
+    },
+    {
+     "v": "EE",
+     "start": 11.007,
+     "end": 11.133
+    },
+    {
+     "v": "LTH",
+     "start": 11.133,
+     "end": 11.2
+    }
+   ]
+  },
+  {
+   "id": 31,
+   "line": 4,
+   "text": "locomotives",
+   "start": 11.2,
+   "end": 11.959,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 11.2,
+     "end": 11.256
+    },
+    {
+     "v": "OO",
+     "start": 11.256,
+     "end": 11.362
+    },
+    {
+     "v": "AA",
+     "start": 11.362,
+     "end": 11.418
+    },
+    {
+     "v": "AA",
+     "start": 11.418,
+     "end": 11.523
+    },
+    {
+     "v": "MBP",
+     "start": 11.523,
+     "end": 11.58
+    },
+    {
+     "v": "OO",
+     "start": 11.58,
+     "end": 11.685
+    },
+    {
+     "v": "EE",
+     "start": 11.685,
+     "end": 11.741
+    },
+    {
+     "v": "EE",
+     "start": 11.741,
+     "end": 11.847
+    },
+    {
+     "v": "FV",
+     "start": 11.847,
+     "end": 11.903
+    },
+    {
+     "v": "EE",
+     "start": 11.903,
+     "end": 11.959
+    }
+   ]
+  },
+  {
+   "id": 32,
+   "line": 4,
+   "text": "carry",
+   "start": 11.959,
+   "end": 12.253,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 11.959,
+     "end": 12.01
+    },
+    {
+     "v": "AA",
+     "start": 12.01,
+     "end": 12.106
+    },
+    {
+     "v": "OO",
+     "start": 12.106,
+     "end": 12.157
+    },
+    {
+     "v": "EE",
+     "start": 12.157,
+     "end": 12.253
+    }
+   ]
+  },
+  {
+   "id": 33,
+   "line": 4,
+   "text": "a",
+   "start": 12.253,
+   "end": 12.323,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 12.253,
+     "end": 12.323
+    }
+   ]
+  },
+  {
+   "id": 34,
+   "line": 4,
+   "text": "device",
+   "start": 12.323,
+   "end": 12.758,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 12.323,
+     "end": 12.387
+    },
+    {
+     "v": "EE",
+     "start": 12.387,
+     "end": 12.508
+    },
+    {
+     "v": "FV",
+     "start": 12.508,
+     "end": 12.573
+    },
+    {
+     "v": "AA",
+     "start": 12.573,
+     "end": 12.694
+    },
+    {
+     "v": "EE",
+     "start": 12.694,
+     "end": 12.758
+    }
+   ]
+  },
+  {
+   "id": 35,
+   "line": 4,
+   "text": "called",
+   "start": 12.758,
+   "end": 13.094,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 12.758,
+     "end": 12.827
+    },
+    {
+     "v": "AA",
+     "start": 12.827,
+     "end": 12.956
+    },
+    {
+     "v": "LTH",
+     "start": 12.956,
+     "end": 13.025
+    },
+    {
+     "v": "EE",
+     "start": 13.025,
+     "end": 13.094
+    }
+   ]
+  },
+  {
+   "id": 36,
+   "line": 4,
+   "text": "an",
+   "start": 13.094,
+   "end": 13.15,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 13.094,
+     "end": 13.131
+    },
+    {
+     "v": "EE",
+     "start": 13.131,
+     "end": 13.15
+    }
+   ]
+  },
+  {
+   "id": 37,
+   "line": 4,
+   "text": "alerter.",
+   "start": 13.15,
+   "end": 13.632,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 13.15,
+     "end": 13.269
+    },
+    {
+     "v": "LTH",
+     "start": 13.269,
+     "end": 13.332
+    },
+    {
+     "v": "OO",
+     "start": 13.332,
+     "end": 13.45
+    },
+    {
+     "v": "EE",
+     "start": 13.45,
+     "end": 13.513
+    },
+    {
+     "v": "OO",
+     "start": 13.513,
+     "end": 13.632
+    }
+   ]
+  },
+  {
+   "id": 38,
+   "line": 5,
+   "text": "If",
+   "start": 13.93,
+   "end": 14.08,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 13.93,
+     "end": 14.028
+    },
+    {
+     "v": "FV",
+     "start": 14.028,
+     "end": 14.08
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "line": 5,
+   "text": "the",
+   "start": 14.08,
+   "end": 14.189,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 14.08,
+     "end": 14.118
+    },
+    {
+     "v": "AA",
+     "start": 14.118,
+     "end": 14.189
+    }
+   ]
+  },
+  {
+   "id": 40,
+   "line": 5,
+   "text": "driver",
+   "start": 14.189,
+   "end": 14.572,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 14.189,
+     "end": 14.246
+    },
+    {
+     "v": "OO",
+     "start": 14.246,
+     "end": 14.302
+    },
+    {
+     "v": "AA",
+     "start": 14.302,
+     "end": 14.409
+    },
+    {
+     "v": "FV",
+     "start": 14.409,
+     "end": 14.466
+    },
+    {
+     "v": "OO",
+     "start": 14.466,
+     "end": 14.572
+    }
+   ]
+  },
+  {
+   "id": 41,
+   "line": 5,
+   "text": "does",
+   "start": 14.572,
+   "end": 14.842,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 14.572,
+     "end": 14.642
+    },
+    {
+     "v": "AA",
+     "start": 14.642,
+     "end": 14.772
+    },
+    {
+     "v": "EE",
+     "start": 14.772,
+     "end": 14.842
+    }
+   ]
+  },
+  {
+   "id": 42,
+   "line": 5,
+   "text": "nothing",
+   "start": 14.842,
+   "end": 15.231,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 14.842,
+     "end": 14.9
+    },
+    {
+     "v": "AA",
+     "start": 14.9,
+     "end": 15.008
+    },
+    {
+     "v": "LTH",
+     "start": 15.008,
+     "end": 15.065
+    },
+    {
+     "v": "EE",
+     "start": 15.065,
+     "end": 15.173
+    },
+    {
+     "v": "EE",
+     "start": 15.173,
+     "end": 15.231
+    }
+   ]
+  },
+  {
+   "id": 43,
+   "line": 5,
+   "text": "for",
+   "start": 15.231,
+   "end": 15.425,
+   "visemes": [
+    {
+     "v": "FV",
+     "start": 15.231,
+     "end": 15.281
+    },
+    {
+     "v": "AA",
+     "start": 15.281,
+     "end": 15.375
+    },
+    {
+     "v": "OO",
+     "start": 15.375,
+     "end": 15.425
+    }
+   ]
+  },
+  {
+   "id": 44,
+   "line": 5,
+   "text": "too",
+   "start": 15.425,
+   "end": 15.658,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 15.425,
+     "end": 15.506
+    },
+    {
+     "v": "OO",
+     "start": 15.506,
+     "end": 15.658
+    }
+   ]
+  },
+  {
+   "id": 45,
+   "line": 5,
+   "text": "long,",
+   "start": 15.658,
+   "end": 16.122,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 15.658,
+     "end": 15.778
+    },
+    {
+     "v": "AA",
+     "start": 15.778,
+     "end": 16.002
+    },
+    {
+     "v": "EE",
+     "start": 16.002,
+     "end": 16.122
+    }
+   ]
+  },
+  {
+   "id": 46,
+   "line": 5,
+   "text": "a",
+   "start": 16.302,
+   "end": 16.372,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 16.302,
+     "end": 16.372
+    }
+   ]
+  },
+  {
+   "id": 47,
+   "line": 5,
+   "text": "light",
+   "start": 16.372,
+   "end": 16.665,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 16.372,
+     "end": 16.448
+    },
+    {
+     "v": "AA",
+     "start": 16.448,
+     "end": 16.589
+    },
+    {
+     "v": "EE",
+     "start": 16.589,
+     "end": 16.665
+    }
+   ]
+  },
+  {
+   "id": 48,
+   "line": 5,
+   "text": "starts",
+   "start": 16.665,
+   "end": 17.137,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 16.665,
+     "end": 16.734
+    },
+    {
+     "v": "EE",
+     "start": 16.734,
+     "end": 16.802
+    },
+    {
+     "v": "AA",
+     "start": 16.802,
+     "end": 16.931
+    },
+    {
+     "v": "OO",
+     "start": 16.931,
+     "end": 17
+    },
+    {
+     "v": "EE",
+     "start": 17,
+     "end": 17.068
+    },
+    {
+     "v": "EE",
+     "start": 17.068,
+     "end": 17.137
+    }
+   ]
+  },
+  {
+   "id": 49,
+   "line": 5,
+   "text": "flashing.",
+   "start": 17.137,
+   "end": 17.749,
+   "visemes": [
+    {
+     "v": "FV",
+     "start": 17.137,
+     "end": 17.216
+    },
+    {
+     "v": "LTH",
+     "start": 17.216,
+     "end": 17.295
+    },
+    {
+     "v": "AA",
+     "start": 17.295,
+     "end": 17.443
+    },
+    {
+     "v": "OO",
+     "start": 17.443,
+     "end": 17.522
+    },
+    {
+     "v": "EE",
+     "start": 17.522,
+     "end": 17.67
+    },
+    {
+     "v": "EE",
+     "start": 17.67,
+     "end": 17.749
+    }
+   ]
+  },
+  {
+   "id": 50,
+   "line": 6,
+   "text": "Ignore",
+   "start": 18.047,
+   "end": 18.43,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 18.047,
+     "end": 18.153
+    },
+    {
+     "v": "AA",
+     "start": 18.153,
+     "end": 18.21
+    },
+    {
+     "v": "EE",
+     "start": 18.21,
+     "end": 18.267
+    },
+    {
+     "v": "AA",
+     "start": 18.267,
+     "end": 18.373
+    },
+    {
+     "v": "OO",
+     "start": 18.373,
+     "end": 18.43
+    }
+   ]
+  },
+  {
+   "id": 51,
+   "line": 6,
+   "text": "that",
+   "start": 18.43,
+   "end": 18.674,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 18.43,
+     "end": 18.493
+    },
+    {
+     "v": "AA",
+     "start": 18.493,
+     "end": 18.611
+    },
+    {
+     "v": "EE",
+     "start": 18.611,
+     "end": 18.674
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "line": 6,
+   "text": "light,",
+   "start": 18.674,
+   "end": 19.013,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 18.674,
+     "end": 18.761
+    },
+    {
+     "v": "AA",
+     "start": 18.761,
+     "end": 18.926
+    },
+    {
+     "v": "EE",
+     "start": 18.926,
+     "end": 19.013
+    }
+   ]
+  },
+  {
+   "id": 53,
+   "line": 6,
+   "text": "and",
+   "start": 19.193,
+   "end": 19.361,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 19.193,
+     "end": 19.274
+    },
+    {
+     "v": "EE",
+     "start": 19.274,
+     "end": 19.318
+    },
+    {
+     "v": "EE",
+     "start": 19.318,
+     "end": 19.361
+    }
+   ]
+  },
+  {
+   "id": 54,
+   "line": 6,
+   "text": "an",
+   "start": 19.361,
+   "end": 19.416,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 19.361,
+     "end": 19.397
+    },
+    {
+     "v": "EE",
+     "start": 19.397,
+     "end": 19.416
+    }
+   ]
+  },
+  {
+   "id": 55,
+   "line": 6,
+   "text": "alarm",
+   "start": 19.416,
+   "end": 19.815,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 19.416,
+     "end": 19.527
+    },
+    {
+     "v": "LTH",
+     "start": 19.527,
+     "end": 19.586
+    },
+    {
+     "v": "AA",
+     "start": 19.586,
+     "end": 19.697
+    },
+    {
+     "v": "OO",
+     "start": 19.697,
+     "end": 19.756
+    },
+    {
+     "v": "MBP",
+     "start": 19.756,
+     "end": 19.815
+    }
+   ]
+  },
+  {
+   "id": 56,
+   "line": 6,
+   "text": "clock",
+   "start": 19.815,
+   "end": 20.206,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 19.815,
+     "end": 19.895
+    },
+    {
+     "v": "LTH",
+     "start": 19.895,
+     "end": 19.975
+    },
+    {
+     "v": "AA",
+     "start": 19.975,
+     "end": 20.126
+    },
+    {
+     "v": "AA",
+     "start": 20.126,
+     "end": 20.206
+    }
+   ]
+  },
+  {
+   "id": 57,
+   "line": 6,
+   "text": "starts",
+   "start": 20.206,
+   "end": 20.678,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 20.206,
+     "end": 20.275
+    },
+    {
+     "v": "EE",
+     "start": 20.275,
+     "end": 20.343
+    },
+    {
+     "v": "AA",
+     "start": 20.343,
+     "end": 20.472
+    },
+    {
+     "v": "OO",
+     "start": 20.472,
+     "end": 20.541
+    },
+    {
+     "v": "EE",
+     "start": 20.541,
+     "end": 20.609
+    },
+    {
+     "v": "EE",
+     "start": 20.609,
+     "end": 20.678
+    }
+   ]
+  },
+  {
+   "id": 58,
+   "line": 6,
+   "text": "screaming",
+   "start": 20.678,
+   "end": 21.113,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 20.678,
+     "end": 20.728
+    },
+    {
+     "v": "AA",
+     "start": 20.728,
+     "end": 20.777
+    },
+    {
+     "v": "OO",
+     "start": 20.777,
+     "end": 20.827
+    },
+    {
+     "v": "EE",
+     "start": 20.827,
+     "end": 20.92
+    },
+    {
+     "v": "MBP",
+     "start": 20.92,
+     "end": 20.97
+    },
+    {
+     "v": "EE",
+     "start": 20.97,
+     "end": 21.063
+    },
+    {
+     "v": "EE",
+     "start": 21.063,
+     "end": 21.113
+    }
+   ]
+  },
+  {
+   "id": 59,
+   "line": 6,
+   "text": "at",
+   "start": 21.113,
+   "end": 21.33,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 21.113,
+     "end": 21.255
+    },
+    {
+     "v": "EE",
+     "start": 21.255,
+     "end": 21.33
+    }
+   ]
+  },
+  {
+   "id": 60,
+   "line": 6,
+   "text": "him.",
+   "start": 21.33,
+   "end": 21.613,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 21.33,
+     "end": 21.403
+    },
+    {
+     "v": "EE",
+     "start": 21.403,
+     "end": 21.54
+    },
+    {
+     "v": "MBP",
+     "start": 21.54,
+     "end": 21.613
+    }
+   ]
+  },
+  {
+   "id": 61,
+   "line": 7,
+   "text": "Ignore",
+   "start": 21.91,
+   "end": 22.293,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 21.91,
+     "end": 22.016
+    },
+    {
+     "v": "AA",
+     "start": 22.016,
+     "end": 22.073
+    },
+    {
+     "v": "EE",
+     "start": 22.073,
+     "end": 22.13
+    },
+    {
+     "v": "AA",
+     "start": 22.13,
+     "end": 22.236
+    },
+    {
+     "v": "OO",
+     "start": 22.236,
+     "end": 22.293
+    }
+   ]
+  },
+  {
+   "id": 62,
+   "line": 7,
+   "text": "the",
+   "start": 22.293,
+   "end": 22.408,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 22.293,
+     "end": 22.333
+    },
+    {
+     "v": "AA",
+     "start": 22.333,
+     "end": 22.408
+    }
+   ]
+  },
+  {
+   "id": 63,
+   "line": 7,
+   "text": "alarm,",
+   "start": 22.408,
+   "end": 22.933,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 22.408,
+     "end": 22.554
+    },
+    {
+     "v": "LTH",
+     "start": 22.554,
+     "end": 22.632
+    },
+    {
+     "v": "AA",
+     "start": 22.632,
+     "end": 22.777
+    },
+    {
+     "v": "OO",
+     "start": 22.777,
+     "end": 22.855
+    },
+    {
+     "v": "MBP",
+     "start": 22.855,
+     "end": 22.933
+    }
+   ]
+  },
+  {
+   "id": 64,
+   "line": 7,
+   "text": "and",
+   "start": 23.113,
+   "end": 23.307,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 23.113,
+     "end": 23.207
+    },
+    {
+     "v": "EE",
+     "start": 23.207,
+     "end": 23.257
+    },
+    {
+     "v": "EE",
+     "start": 23.257,
+     "end": 23.307
+    }
+   ]
+  },
+  {
+   "id": 65,
+   "line": 7,
+   "text": "the",
+   "start": 23.307,
+   "end": 23.415,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 23.307,
+     "end": 23.345
+    },
+    {
+     "v": "AA",
+     "start": 23.345,
+     "end": 23.415
+    }
+   ]
+  },
+  {
+   "id": 66,
+   "line": 7,
+   "text": "brakes",
+   "start": 23.415,
+   "end": 23.822,
+   "visemes": [
+    {
+     "v": "MBP",
+     "start": 23.415,
+     "end": 23.484
+    },
+    {
+     "v": "OO",
+     "start": 23.484,
+     "end": 23.554
+    },
+    {
+     "v": "EE",
+     "start": 23.554,
+     "end": 23.683
+    },
+    {
+     "v": "AA",
+     "start": 23.683,
+     "end": 23.753
+    },
+    {
+     "v": "EE",
+     "start": 23.753,
+     "end": 23.822
+    }
+   ]
+  },
+  {
+   "id": 67,
+   "line": 7,
+   "text": "come",
+   "start": 23.822,
+   "end": 23.998,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 23.822,
+     "end": 23.867
+    },
+    {
+     "v": "AA",
+     "start": 23.867,
+     "end": 23.953
+    },
+    {
+     "v": "MBP",
+     "start": 23.953,
+     "end": 23.998
+    }
+   ]
+  },
+  {
+   "id": 68,
+   "line": 7,
+   "text": "on",
+   "start": 23.998,
+   "end": 24.155,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 23.998,
+     "end": 24.1
+    },
+    {
+     "v": "EE",
+     "start": 24.1,
+     "end": 24.155
+    }
+   ]
+  },
+  {
+   "id": 69,
+   "line": 7,
+   "text": "all",
+   "start": 24.155,
+   "end": 24.418,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 24.155,
+     "end": 24.327
+    },
+    {
+     "v": "LTH",
+     "start": 24.327,
+     "end": 24.418
+    }
+   ]
+  },
+  {
+   "id": 70,
+   "line": 7,
+   "text": "by",
+   "start": 24.418,
+   "end": 24.559,
+   "visemes": [
+    {
+     "v": "MBP",
+     "start": 24.418,
+     "end": 24.467
+    },
+    {
+     "v": "AA",
+     "start": 24.467,
+     "end": 24.559
+    }
+   ]
+  },
+  {
+   "id": 71,
+   "line": 7,
+   "text": "themselves.",
+   "start": 24.559,
+   "end": 25.325,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 24.559,
+     "end": 24.638
+    },
+    {
+     "v": "EE",
+     "start": 24.638,
+     "end": 24.785
+    },
+    {
+     "v": "MBP",
+     "start": 24.785,
+     "end": 24.863
+    },
+    {
+     "v": "EE",
+     "start": 24.863,
+     "end": 24.942
+    },
+    {
+     "v": "EE",
+     "start": 24.942,
+     "end": 25.089
+    },
+    {
+     "v": "LTH",
+     "start": 25.089,
+     "end": 25.168
+    },
+    {
+     "v": "FV",
+     "start": 25.168,
+     "end": 25.246
+    },
+    {
+     "v": "EE",
+     "start": 25.246,
+     "end": 25.325
+    }
+   ]
+  },
+  {
+   "id": 72,
+   "line": 8,
+   "text": "So",
+   "start": 25.622,
+   "end": 25.821,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 25.622,
+     "end": 25.691
+    },
+    {
+     "v": "OO",
+     "start": 25.691,
+     "end": 25.821
+    }
+   ]
+  },
+  {
+   "id": 73,
+   "line": 8,
+   "text": "all",
+   "start": 25.821,
+   "end": 26.038,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 25.821,
+     "end": 25.963
+    },
+    {
+     "v": "LTH",
+     "start": 25.963,
+     "end": 26.038
+    }
+   ]
+  },
+  {
+   "id": 74,
+   "line": 8,
+   "text": "night",
+   "start": 26.038,
+   "end": 26.359,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 26.038,
+     "end": 26.121
+    },
+    {
+     "v": "AA",
+     "start": 26.121,
+     "end": 26.276
+    },
+    {
+     "v": "EE",
+     "start": 26.276,
+     "end": 26.359
+    }
+   ]
+  },
+  {
+   "id": 75,
+   "line": 8,
+   "text": "long,",
+   "start": 26.359,
+   "end": 26.802,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 26.359,
+     "end": 26.473
+    },
+    {
+     "v": "AA",
+     "start": 26.473,
+     "end": 26.688
+    },
+    {
+     "v": "EE",
+     "start": 26.688,
+     "end": 26.802
+    }
+   ]
+  },
+  {
+   "id": 76,
+   "line": 8,
+   "text": "through",
+   "start": 26.982,
+   "end": 27.178,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 26.982,
+     "end": 27.033
+    },
+    {
+     "v": "OO",
+     "start": 27.033,
+     "end": 27.083
+    },
+    {
+     "v": "OO",
+     "start": 27.083,
+     "end": 27.178
+    }
+   ]
+  },
+  {
+   "id": 77,
+   "line": 8,
+   "text": "snow",
+   "start": 27.178,
+   "end": 27.641,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 27.178,
+     "end": 27.297
+    },
+    {
+     "v": "EE",
+     "start": 27.297,
+     "end": 27.417
+    },
+    {
+     "v": "OO",
+     "start": 27.417,
+     "end": 27.641
+    }
+   ]
+  },
+  {
+   "id": 78,
+   "line": 8,
+   "text": "and",
+   "start": 27.641,
+   "end": 27.848,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 27.641,
+     "end": 27.741
+    },
+    {
+     "v": "EE",
+     "start": 27.741,
+     "end": 27.795
+    },
+    {
+     "v": "EE",
+     "start": 27.795,
+     "end": 27.848
+    }
+   ]
+  },
+  {
+   "id": 79,
+   "line": 8,
+   "text": "wind",
+   "start": 27.848,
+   "end": 28.15,
+   "visemes": [
+    {
+     "v": "OO",
+     "start": 27.848,
+     "end": 27.91
+    },
+    {
+     "v": "AA",
+     "start": 27.91,
+     "end": 28.026
+    },
+    {
+     "v": "EE",
+     "start": 28.026,
+     "end": 28.088
+    },
+    {
+     "v": "EE",
+     "start": 28.088,
+     "end": 28.15
+    }
+   ]
+  },
+  {
+   "id": 80,
+   "line": 8,
+   "text": "and",
+   "start": 28.15,
+   "end": 28.337,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 28.15,
+     "end": 28.24
+    },
+    {
+     "v": "EE",
+     "start": 28.24,
+     "end": 28.289
+    },
+    {
+     "v": "EE",
+     "start": 28.289,
+     "end": 28.337
+    }
+   ]
+  },
+  {
+   "id": 81,
+   "line": 8,
+   "text": "total",
+   "start": 28.337,
+   "end": 28.703,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 28.337,
+     "end": 28.391
+    },
+    {
+     "v": "OO",
+     "start": 28.391,
+     "end": 28.493
+    },
+    {
+     "v": "EE",
+     "start": 28.493,
+     "end": 28.547
+    },
+    {
+     "v": "AA",
+     "start": 28.547,
+     "end": 28.649
+    },
+    {
+     "v": "LTH",
+     "start": 28.649,
+     "end": 28.703
+    }
+   ]
+  },
+  {
+   "id": 82,
+   "line": 8,
+   "text": "silence,",
+   "start": 28.703,
+   "end": 29.278,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 28.703,
+     "end": 28.777
+    },
+    {
+     "v": "AA",
+     "start": 28.777,
+     "end": 28.916
+    },
+    {
+     "v": "LTH",
+     "start": 28.916,
+     "end": 28.991
+    },
+    {
+     "v": "AA",
+     "start": 28.991,
+     "end": 29.13
+    },
+    {
+     "v": "EE",
+     "start": 29.13,
+     "end": 29.204
+    },
+    {
+     "v": "EE",
+     "start": 29.204,
+     "end": 29.278
+    }
+   ]
+  },
+  {
+   "id": 83,
+   "line": 9,
+   "text": "this",
+   "start": 29.575,
+   "end": 29.785,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 29.575,
+     "end": 29.629
+    },
+    {
+     "v": "EE",
+     "start": 29.629,
+     "end": 29.731
+    },
+    {
+     "v": "EE",
+     "start": 29.731,
+     "end": 29.785
+    }
+   ]
+  },
+  {
+   "id": 84,
+   "line": 9,
+   "text": "man",
+   "start": 29.785,
+   "end": 30.052,
+   "visemes": [
+    {
+     "v": "MBP",
+     "start": 29.785,
+     "end": 29.854
+    },
+    {
+     "v": "AA",
+     "start": 29.854,
+     "end": 29.983
+    },
+    {
+     "v": "EE",
+     "start": 29.983,
+     "end": 30.052
+    }
+   ]
+  },
+  {
+   "id": 85,
+   "line": 9,
+   "text": "must",
+   "start": 30.052,
+   "end": 30.352,
+   "visemes": [
+    {
+     "v": "MBP",
+     "start": 30.052,
+     "end": 30.114
+    },
+    {
+     "v": "AA",
+     "start": 30.114,
+     "end": 30.229
+    },
+    {
+     "v": "EE",
+     "start": 30.229,
+     "end": 30.29
+    },
+    {
+     "v": "EE",
+     "start": 30.29,
+     "end": 30.352
+    }
+   ]
+  },
+  {
+   "id": 86,
+   "line": 9,
+   "text": "keep",
+   "start": 30.352,
+   "end": 30.712,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 30.352,
+     "end": 30.445
+    },
+    {
+     "v": "EE",
+     "start": 30.445,
+     "end": 30.619
+    },
+    {
+     "v": "MBP",
+     "start": 30.619,
+     "end": 30.712
+    }
+   ]
+  },
+  {
+   "id": 87,
+   "line": 9,
+   "text": "proving",
+   "start": 30.712,
+   "end": 31.157,
+   "visemes": [
+    {
+     "v": "MBP",
+     "start": 30.712,
+     "end": 30.769
+    },
+    {
+     "v": "OO",
+     "start": 30.769,
+     "end": 30.827
+    },
+    {
+     "v": "OO",
+     "start": 30.827,
+     "end": 30.935
+    },
+    {
+     "v": "FV",
+     "start": 30.935,
+     "end": 30.992
+    },
+    {
+     "v": "EE",
+     "start": 30.992,
+     "end": 31.1
+    },
+    {
+     "v": "EE",
+     "start": 31.1,
+     "end": 31.157
+    }
+   ]
+  },
+  {
+   "id": 88,
+   "line": 9,
+   "text": "that",
+   "start": 31.157,
+   "end": 31.379,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 31.157,
+     "end": 31.214
+    },
+    {
+     "v": "AA",
+     "start": 31.214,
+     "end": 31.322
+    },
+    {
+     "v": "EE",
+     "start": 31.322,
+     "end": 31.379
+    }
+   ]
+  },
+  {
+   "id": 89,
+   "line": 9,
+   "text": "he",
+   "start": 31.379,
+   "end": 31.509,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 31.379,
+     "end": 31.424
+    },
+    {
+     "v": "EE",
+     "start": 31.424,
+     "end": 31.509
+    }
+   ]
+  },
+  {
+   "id": 90,
+   "line": 9,
+   "text": "is",
+   "start": 31.509,
+   "end": 31.661,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 31.509,
+     "end": 31.608
+    },
+    {
+     "v": "EE",
+     "start": 31.608,
+     "end": 31.661
+    }
+   ]
+  },
+  {
+   "id": 91,
+   "line": 9,
+   "text": "still",
+   "start": 31.661,
+   "end": 31.98,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 31.661,
+     "end": 31.726
+    },
+    {
+     "v": "EE",
+     "start": 31.726,
+     "end": 31.792
+    },
+    {
+     "v": "EE",
+     "start": 31.792,
+     "end": 31.915
+    },
+    {
+     "v": "LTH",
+     "start": 31.915,
+     "end": 31.98
+    }
+   ]
+  },
+  {
+   "id": 92,
+   "line": 9,
+   "text": "alive.",
+   "start": 31.98,
+   "end": 32.487,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 31.98,
+     "end": 32.145
+    },
+    {
+     "v": "LTH",
+     "start": 32.145,
+     "end": 32.234
+    },
+    {
+     "v": "AA",
+     "start": 32.234,
+     "end": 32.399
+    },
+    {
+     "v": "FV",
+     "start": 32.399,
+     "end": 32.487
+    }
+   ]
+  },
+  {
+   "id": 93,
+   "line": 10,
+   "text": "He",
+   "start": 32.784,
+   "end": 32.935,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 32.784,
+     "end": 32.837
+    },
+    {
+     "v": "EE",
+     "start": 32.837,
+     "end": 32.935
+    }
+   ]
+  },
+  {
+   "id": 94,
+   "line": 10,
+   "text": "pulls",
+   "start": 32.935,
+   "end": 33.25,
+   "visemes": [
+    {
+     "v": "MBP",
+     "start": 32.935,
+     "end": 33
+    },
+    {
+     "v": "OO",
+     "start": 33,
+     "end": 33.121
+    },
+    {
+     "v": "LTH",
+     "start": 33.121,
+     "end": 33.185
+    },
+    {
+     "v": "EE",
+     "start": 33.185,
+     "end": 33.25
+    }
+   ]
+  },
+  {
+   "id": 95,
+   "line": 10,
+   "text": "a",
+   "start": 33.25,
+   "end": 33.325,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 33.25,
+     "end": 33.325
+    }
+   ]
+  },
+  {
+   "id": 96,
+   "line": 10,
+   "text": "lever.",
+   "start": 33.325,
+   "end": 33.908,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 33.325,
+     "end": 33.426
+    },
+    {
+     "v": "EE",
+     "start": 33.426,
+     "end": 33.617
+    },
+    {
+     "v": "FV",
+     "start": 33.617,
+     "end": 33.718
+    },
+    {
+     "v": "OO",
+     "start": 33.718,
+     "end": 33.908
+    }
+   ]
+  },
+  {
+   "id": 97,
+   "line": 10,
+   "text": "The",
+   "start": 34.088,
+   "end": 34.198,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 34.088,
+     "end": 34.126
+    },
+    {
+     "v": "AA",
+     "start": 34.126,
+     "end": 34.198
+    }
+   ]
+  },
+  {
+   "id": 98,
+   "line": 10,
+   "text": "train",
+   "start": 34.198,
+   "end": 34.571,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 34.198,
+     "end": 34.275
+    },
+    {
+     "v": "OO",
+     "start": 34.275,
+     "end": 34.351
+    },
+    {
+     "v": "EE",
+     "start": 34.351,
+     "end": 34.494
+    },
+    {
+     "v": "EE",
+     "start": 34.494,
+     "end": 34.571
+    }
+   ]
+  },
+  {
+   "id": 99,
+   "line": 10,
+   "text": "relaxes.",
+   "start": 34.571,
+   "end": 35.226,
+   "visemes": [
+    {
+     "v": "OO",
+     "start": 34.571,
+     "end": 34.633
+    },
+    {
+     "v": "EE",
+     "start": 34.633,
+     "end": 34.748
+    },
+    {
+     "v": "LTH",
+     "start": 34.748,
+     "end": 34.81
+    },
+    {
+     "v": "AA",
+     "start": 34.81,
+     "end": 34.925
+    },
+    {
+     "v": "AA",
+     "start": 34.925,
+     "end": 34.987
+    },
+    {
+     "v": "EE",
+     "start": 34.987,
+     "end": 35.049
+    },
+    {
+     "v": "EE",
+     "start": 35.049,
+     "end": 35.164
+    },
+    {
+     "v": "EE",
+     "start": 35.164,
+     "end": 35.226
+    }
+   ]
+  },
+  {
+   "id": 100,
+   "line": 11,
+   "text": "He",
+   "start": 35.524,
+   "end": 35.674,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 35.524,
+     "end": 35.576
+    },
+    {
+     "v": "EE",
+     "start": 35.576,
+     "end": 35.674
+    }
+   ]
+  },
+  {
+   "id": 101,
+   "line": 11,
+   "text": "blows",
+   "start": 35.674,
+   "end": 36.031,
+   "visemes": [
+    {
+     "v": "MBP",
+     "start": 35.674,
+     "end": 35.747
+    },
+    {
+     "v": "LTH",
+     "start": 35.747,
+     "end": 35.82
+    },
+    {
+     "v": "OO",
+     "start": 35.82,
+     "end": 35.958
+    },
+    {
+     "v": "EE",
+     "start": 35.958,
+     "end": 36.031
+    }
+   ]
+  },
+  {
+   "id": 102,
+   "line": 11,
+   "text": "the",
+   "start": 36.031,
+   "end": 36.145,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 36.031,
+     "end": 36.071
+    },
+    {
+     "v": "AA",
+     "start": 36.071,
+     "end": 36.145
+    }
+   ]
+  },
+  {
+   "id": 103,
+   "line": 11,
+   "text": "horn.",
+   "start": 36.145,
+   "end": 36.75,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 36.145,
+     "end": 36.269
+    },
+    {
+     "v": "AA",
+     "start": 36.269,
+     "end": 36.502
+    },
+    {
+     "v": "OO",
+     "start": 36.502,
+     "end": 36.626
+    },
+    {
+     "v": "EE",
+     "start": 36.626,
+     "end": 36.75
+    }
+   ]
+  },
+  {
+   "id": 104,
+   "line": 11,
+   "text": "The",
+   "start": 36.93,
+   "end": 37.04,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 36.93,
+     "end": 36.968
+    },
+    {
+     "v": "AA",
+     "start": 36.968,
+     "end": 37.04
+    }
+   ]
+  },
+  {
+   "id": 105,
+   "line": 11,
+   "text": "train",
+   "start": 37.04,
+   "end": 37.413,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 37.04,
+     "end": 37.117
+    },
+    {
+     "v": "OO",
+     "start": 37.117,
+     "end": 37.193
+    },
+    {
+     "v": "EE",
+     "start": 37.193,
+     "end": 37.336
+    },
+    {
+     "v": "EE",
+     "start": 37.336,
+     "end": 37.413
+    }
+   ]
+  },
+  {
+   "id": 106,
+   "line": 11,
+   "text": "relaxes.",
+   "start": 37.413,
+   "end": 38.067,
+   "visemes": [
+    {
+     "v": "OO",
+     "start": 37.413,
+     "end": 37.475
+    },
+    {
+     "v": "EE",
+     "start": 37.475,
+     "end": 37.59
+    },
+    {
+     "v": "LTH",
+     "start": 37.59,
+     "end": 37.652
+    },
+    {
+     "v": "AA",
+     "start": 37.652,
+     "end": 37.767
+    },
+    {
+     "v": "AA",
+     "start": 37.767,
+     "end": 37.828
+    },
+    {
+     "v": "EE",
+     "start": 37.828,
+     "end": 37.89
+    },
+    {
+     "v": "EE",
+     "start": 37.89,
+     "end": 38.005
+    },
+    {
+     "v": "EE",
+     "start": 38.005,
+     "end": 38.067
+    }
+   ]
+  },
+  {
+   "id": 107,
+   "line": 12,
+   "text": "He",
+   "start": 38.365,
+   "end": 38.515,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 38.365,
+     "end": 38.417
+    },
+    {
+     "v": "EE",
+     "start": 38.417,
+     "end": 38.515
+    }
+   ]
+  },
+  {
+   "id": 108,
+   "line": 12,
+   "text": "blinks.",
+   "start": 38.515,
+   "end": 39.239,
+   "visemes": [
+    {
+     "v": "MBP",
+     "start": 38.515,
+     "end": 38.62
+    },
+    {
+     "v": "LTH",
+     "start": 38.62,
+     "end": 38.726
+    },
+    {
+     "v": "EE",
+     "start": 38.726,
+     "end": 38.923
+    },
+    {
+     "v": "EE",
+     "start": 38.923,
+     "end": 39.028
+    },
+    {
+     "v": "AA",
+     "start": 39.028,
+     "end": 39.134
+    },
+    {
+     "v": "EE",
+     "start": 39.134,
+     "end": 39.239
+    }
+   ]
+  },
+  {
+   "id": 109,
+   "line": 12,
+   "text": "The",
+   "start": 39.419,
+   "end": 39.529,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 39.419,
+     "end": 39.457
+    },
+    {
+     "v": "AA",
+     "start": 39.457,
+     "end": 39.529
+    }
+   ]
+  },
+  {
+   "id": 110,
+   "line": 12,
+   "text": "train",
+   "start": 39.529,
+   "end": 39.824,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 39.529,
+     "end": 39.59
+    },
+    {
+     "v": "OO",
+     "start": 39.59,
+     "end": 39.65
+    },
+    {
+     "v": "EE",
+     "start": 39.65,
+     "end": 39.763
+    },
+    {
+     "v": "EE",
+     "start": 39.763,
+     "end": 39.824
+    }
+   ]
+  },
+  {
+   "id": 111,
+   "line": 12,
+   "text": "is",
+   "start": 39.824,
+   "end": 40.001,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 39.824,
+     "end": 39.939
+    },
+    {
+     "v": "EE",
+     "start": 39.939,
+     "end": 40.001
+    }
+   ]
+  },
+  {
+   "id": 112,
+   "line": 12,
+   "text": "not",
+   "start": 40.001,
+   "end": 40.229,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 40.001,
+     "end": 40.06
+    },
+    {
+     "v": "AA",
+     "start": 40.06,
+     "end": 40.17
+    },
+    {
+     "v": "EE",
+     "start": 40.17,
+     "end": 40.229
+    }
+   ]
+  },
+  {
+   "id": 113,
+   "line": 12,
+   "text": "impressed.",
+   "start": 40.229,
+   "end": 40.792,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 40.229,
+     "end": 40.35
+    },
+    {
+     "v": "MBP",
+     "start": 40.35,
+     "end": 40.414
+    },
+    {
+     "v": "MBP",
+     "start": 40.414,
+     "end": 40.478
+    },
+    {
+     "v": "OO",
+     "start": 40.478,
+     "end": 40.543
+    },
+    {
+     "v": "EE",
+     "start": 40.543,
+     "end": 40.663
+    },
+    {
+     "v": "EE",
+     "start": 40.663,
+     "end": 40.728
+    },
+    {
+     "v": "EE",
+     "start": 40.728,
+     "end": 40.792
+    }
+   ]
+  },
+  {
+   "id": 114,
+   "line": 13,
+   "text": "Then,",
+   "start": 41.09,
+   "end": 41.512,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 41.09,
+     "end": 41.199
+    },
+    {
+     "v": "EE",
+     "start": 41.199,
+     "end": 41.403
+    },
+    {
+     "v": "EE",
+     "start": 41.403,
+     "end": 41.512
+    }
+   ]
+  },
+  {
+   "id": 115,
+   "line": 13,
+   "text": "at",
+   "start": 41.692,
+   "end": 41.874,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 41.692,
+     "end": 41.811
+    },
+    {
+     "v": "EE",
+     "start": 41.811,
+     "end": 41.874
+    }
+   ]
+  },
+  {
+   "id": 116,
+   "line": 13,
+   "text": "minus",
+   "start": 41.874,
+   "end": 42.214,
+   "visemes": [
+    {
+     "v": "MBP",
+     "start": 41.874,
+     "end": 41.924
+    },
+    {
+     "v": "AA",
+     "start": 41.924,
+     "end": 42.019
+    },
+    {
+     "v": "EE",
+     "start": 42.019,
+     "end": 42.069
+    },
+    {
+     "v": "AA",
+     "start": 42.069,
+     "end": 42.164
+    },
+    {
+     "v": "EE",
+     "start": 42.164,
+     "end": 42.214
+    }
+   ]
+  },
+  {
+   "id": 117,
+   "line": 13,
+   "text": "forty,",
+   "start": 42.214,
+   "end": 42.674,
+   "visemes": [
+    {
+     "v": "FV",
+     "start": 42.214,
+     "end": 42.282
+    },
+    {
+     "v": "AA",
+     "start": 42.282,
+     "end": 42.41
+    },
+    {
+     "v": "OO",
+     "start": 42.41,
+     "end": 42.478
+    },
+    {
+     "v": "EE",
+     "start": 42.478,
+     "end": 42.546
+    },
+    {
+     "v": "EE",
+     "start": 42.546,
+     "end": 42.674
+    }
+   ]
+  },
+  {
+   "id": 118,
+   "line": 13,
+   "text": "his",
+   "start": 42.854,
+   "end": 43.068,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 42.854,
+     "end": 42.909
+    },
+    {
+     "v": "EE",
+     "start": 42.909,
+     "end": 43.013
+    },
+    {
+     "v": "EE",
+     "start": 43.013,
+     "end": 43.068
+    }
+   ]
+  },
+  {
+   "id": 119,
+   "line": 13,
+   "text": "eyes",
+   "start": 43.068,
+   "end": 43.331,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 43.068,
+     "end": 43.24
+    },
+    {
+     "v": "EE",
+     "start": 43.24,
+     "end": 43.331
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "line": 13,
+   "text": "finally",
+   "start": 43.331,
+   "end": 43.743,
+   "visemes": [
+    {
+     "v": "FV",
+     "start": 43.331,
+     "end": 43.379
+    },
+    {
+     "v": "AA",
+     "start": 43.379,
+     "end": 43.468
+    },
+    {
+     "v": "EE",
+     "start": 43.468,
+     "end": 43.516
+    },
+    {
+     "v": "AA",
+     "start": 43.516,
+     "end": 43.606
+    },
+    {
+     "v": "LTH",
+     "start": 43.606,
+     "end": 43.653
+    },
+    {
+     "v": "EE",
+     "start": 43.653,
+     "end": 43.743
+    }
+   ]
+  },
+  {
+   "id": 121,
+   "line": 13,
+   "text": "give",
+   "start": 43.743,
+   "end": 43.983,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 43.743,
+     "end": 43.805
+    },
+    {
+     "v": "EE",
+     "start": 43.805,
+     "end": 43.921
+    },
+    {
+     "v": "FV",
+     "start": 43.921,
+     "end": 43.983
+    }
+   ]
+  },
+  {
+   "id": 122,
+   "line": 13,
+   "text": "up",
+   "start": 43.983,
+   "end": 44.324,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 43.983,
+     "end": 44.205
+    },
+    {
+     "v": "MBP",
+     "start": 44.205,
+     "end": 44.324
+    }
+   ]
+  },
+  {
+   "id": 123,
+   "line": 13,
+   "text": "and",
+   "start": 44.324,
+   "end": 44.516,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 44.324,
+     "end": 44.417
+    },
+    {
+     "v": "EE",
+     "start": 44.417,
+     "end": 44.466
+    },
+    {
+     "v": "EE",
+     "start": 44.466,
+     "end": 44.516
+    }
+   ]
+  },
+  {
+   "id": 124,
+   "line": 13,
+   "text": "close.",
+   "start": 44.516,
+   "end": 45.034,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 44.516,
+     "end": 44.622
+    },
+    {
+     "v": "LTH",
+     "start": 44.622,
+     "end": 44.729
+    },
+    {
+     "v": "OO",
+     "start": 44.729,
+     "end": 44.928
+    },
+    {
+     "v": "EE",
+     "start": 44.928,
+     "end": 45.034
+    }
+   ]
+  },
+  {
+   "id": 125,
+   "line": 14,
+   "text": "Light.",
+   "start": 45.331,
+   "end": 45.868,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 45.331,
+     "end": 45.47
+    },
+    {
+     "v": "AA",
+     "start": 45.47,
+     "end": 45.729
+    },
+    {
+     "v": "EE",
+     "start": 45.729,
+     "end": 45.868
+    }
+   ]
+  },
+  {
+   "id": 126,
+   "line": 14,
+   "text": "Alarm.",
+   "start": 46.048,
+   "end": 46.732,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 46.048,
+     "end": 46.238
+    },
+    {
+     "v": "LTH",
+     "start": 46.238,
+     "end": 46.339
+    },
+    {
+     "v": "AA",
+     "start": 46.339,
+     "end": 46.529
+    },
+    {
+     "v": "OO",
+     "start": 46.529,
+     "end": 46.631
+    },
+    {
+     "v": "MBP",
+     "start": 46.631,
+     "end": 46.732
+    }
+   ]
+  },
+  {
+   "id": 127,
+   "line": 14,
+   "text": "Brakes.",
+   "start": 46.912,
+   "end": 47.535,
+   "visemes": [
+    {
+     "v": "MBP",
+     "start": 46.912,
+     "end": 47.018
+    },
+    {
+     "v": "OO",
+     "start": 47.018,
+     "end": 47.124
+    },
+    {
+     "v": "EE",
+     "start": 47.124,
+     "end": 47.323
+    },
+    {
+     "v": "AA",
+     "start": 47.323,
+     "end": 47.429
+    },
+    {
+     "v": "EE",
+     "start": 47.429,
+     "end": 47.535
+    }
+   ]
+  },
+  {
+   "id": 128,
+   "line": 14,
+   "text": "And",
+   "start": 47.715,
+   "end": 47.909,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 47.715,
+     "end": 47.809
+    },
+    {
+     "v": "EE",
+     "start": 47.809,
+     "end": 47.859
+    },
+    {
+     "v": "EE",
+     "start": 47.859,
+     "end": 47.909
+    }
+   ]
+  },
+  {
+   "id": 129,
+   "line": 14,
+   "text": "the",
+   "start": 47.909,
+   "end": 48.016,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 47.909,
+     "end": 47.946
+    },
+    {
+     "v": "AA",
+     "start": 47.946,
+     "end": 48.016
+    }
+   ]
+  },
+  {
+   "id": 130,
+   "line": 14,
+   "text": "whole",
+   "start": 48.016,
+   "end": 48.322,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 48.016,
+     "end": 48.095
+    },
+    {
+     "v": "OO",
+     "start": 48.095,
+     "end": 48.243
+    },
+    {
+     "v": "LTH",
+     "start": 48.243,
+     "end": 48.322
+    }
+   ]
+  },
+  {
+   "id": 131,
+   "line": 14,
+   "text": "frozen",
+   "start": 48.322,
+   "end": 48.763,
+   "visemes": [
+    {
+     "v": "FV",
+     "start": 48.322,
+     "end": 48.379
+    },
+    {
+     "v": "OO",
+     "start": 48.379,
+     "end": 48.436
+    },
+    {
+     "v": "OO",
+     "start": 48.436,
+     "end": 48.543
+    },
+    {
+     "v": "EE",
+     "start": 48.543,
+     "end": 48.599
+    },
+    {
+     "v": "AA",
+     "start": 48.599,
+     "end": 48.706
+    },
+    {
+     "v": "EE",
+     "start": 48.706,
+     "end": 48.763
+    }
+   ]
+  },
+  {
+   "id": 132,
+   "line": 14,
+   "text": "mountain",
+   "start": 48.763,
+   "end": 49.183,
+   "visemes": [
+    {
+     "v": "MBP",
+     "start": 48.763,
+     "end": 48.817
+    },
+    {
+     "v": "AA",
+     "start": 48.817,
+     "end": 48.919
+    },
+    {
+     "v": "EE",
+     "start": 48.919,
+     "end": 48.973
+    },
+    {
+     "v": "EE",
+     "start": 48.973,
+     "end": 49.027
+    },
+    {
+     "v": "AA",
+     "start": 49.027,
+     "end": 49.129
+    },
+    {
+     "v": "EE",
+     "start": 49.129,
+     "end": 49.183
+    }
+   ]
+  },
+  {
+   "id": 133,
+   "line": 14,
+   "text": "wakes",
+   "start": 49.183,
+   "end": 49.567,
+   "visemes": [
+    {
+     "v": "OO",
+     "start": 49.183,
+     "end": 49.262
+    },
+    {
+     "v": "EE",
+     "start": 49.262,
+     "end": 49.409
+    },
+    {
+     "v": "AA",
+     "start": 49.409,
+     "end": 49.488
+    },
+    {
+     "v": "EE",
+     "start": 49.488,
+     "end": 49.567
+    }
+   ]
+  },
+  {
+   "id": 134,
+   "line": 14,
+   "text": "up.",
+   "start": 49.567,
+   "end": 49.878,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 49.567,
+     "end": 49.77
+    },
+    {
+     "v": "MBP",
+     "start": 49.77,
+     "end": 49.878
+    }
+   ]
+  },
+  {
+   "id": 135,
+   "line": 15,
+   "text": "The",
+   "start": 50.176,
+   "end": 50.299,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 50.176,
+     "end": 50.219
+    },
+    {
+     "v": "AA",
+     "start": 50.219,
+     "end": 50.299
+    }
+   ]
+  },
+  {
+   "id": 136,
+   "line": 15,
+   "text": "driver",
+   "start": 50.299,
+   "end": 50.679,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 50.299,
+     "end": 50.355
+    },
+    {
+     "v": "OO",
+     "start": 50.355,
+     "end": 50.412
+    },
+    {
+     "v": "AA",
+     "start": 50.412,
+     "end": 50.517
+    },
+    {
+     "v": "FV",
+     "start": 50.517,
+     "end": 50.573
+    },
+    {
+     "v": "OO",
+     "start": 50.573,
+     "end": 50.679
+    }
+   ]
+  },
+  {
+   "id": 137,
+   "line": 15,
+   "text": "opens",
+   "start": 50.679,
+   "end": 51.109,
+   "visemes": [
+    {
+     "v": "OO",
+     "start": 50.679,
+     "end": 50.798
+    },
+    {
+     "v": "MBP",
+     "start": 50.798,
+     "end": 50.862
+    },
+    {
+     "v": "AA",
+     "start": 50.862,
+     "end": 50.982
+    },
+    {
+     "v": "EE",
+     "start": 50.982,
+     "end": 51.045
+    },
+    {
+     "v": "EE",
+     "start": 51.045,
+     "end": 51.109
+    }
+   ]
+  },
+  {
+   "id": 138,
+   "line": 15,
+   "text": "one",
+   "start": 51.109,
+   "end": 51.284,
+   "visemes": [
+    {
+     "v": "OO",
+     "start": 51.109,
+     "end": 51.154
+    },
+    {
+     "v": "AA",
+     "start": 51.154,
+     "end": 51.239
+    },
+    {
+     "v": "EE",
+     "start": 51.239,
+     "end": 51.284
+    }
+   ]
+  },
+  {
+   "id": 139,
+   "line": 15,
+   "text": "eye,",
+   "start": 51.284,
+   "end": 51.653,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 51.284,
+     "end": 51.653
+    }
+   ]
+  },
+  {
+   "id": 140,
+   "line": 15,
+   "text": "sighs,",
+   "start": 51.833,
+   "end": 52.32,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 51.833,
+     "end": 51.959
+    },
+    {
+     "v": "AA",
+     "start": 51.959,
+     "end": 52.194
+    },
+    {
+     "v": "EE",
+     "start": 52.194,
+     "end": 52.32
+    }
+   ]
+  },
+  {
+   "id": 141,
+   "line": 15,
+   "text": "and",
+   "start": 52.5,
+   "end": 52.698,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 52.5,
+     "end": 52.596
+    },
+    {
+     "v": "EE",
+     "start": 52.596,
+     "end": 52.647
+    },
+    {
+     "v": "EE",
+     "start": 52.647,
+     "end": 52.698
+    }
+   ]
+  },
+  {
+   "id": 142,
+   "line": 15,
+   "text": "presses",
+   "start": 52.698,
+   "end": 53.167,
+   "visemes": [
+    {
+     "v": "MBP",
+     "start": 52.698,
+     "end": 52.759
+    },
+    {
+     "v": "OO",
+     "start": 52.759,
+     "end": 52.819
+    },
+    {
+     "v": "EE",
+     "start": 52.819,
+     "end": 52.933
+    },
+    {
+     "v": "EE",
+     "start": 52.933,
+     "end": 52.993
+    },
+    {
+     "v": "AA",
+     "start": 52.993,
+     "end": 53.106
+    },
+    {
+     "v": "EE",
+     "start": 53.106,
+     "end": 53.167
+    }
+   ]
+  },
+  {
+   "id": 143,
+   "line": 15,
+   "text": "the",
+   "start": 53.167,
+   "end": 53.281,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 53.167,
+     "end": 53.207
+    },
+    {
+     "v": "AA",
+     "start": 53.207,
+     "end": 53.281
+    }
+   ]
+  },
+  {
+   "id": 144,
+   "line": 15,
+   "text": "little",
+   "start": 53.281,
+   "end": 53.561,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 53.281,
+     "end": 53.322
+    },
+    {
+     "v": "EE",
+     "start": 53.322,
+     "end": 53.4
+    },
+    {
+     "v": "EE",
+     "start": 53.4,
+     "end": 53.442
+    },
+    {
+     "v": "AA",
+     "start": 53.442,
+     "end": 53.52
+    },
+    {
+     "v": "LTH",
+     "start": 53.52,
+     "end": 53.561
+    }
+   ]
+  },
+  {
+   "id": 145,
+   "line": 15,
+   "text": "button.",
+   "start": 53.561,
+   "end": 54.024,
+   "visemes": [
+    {
+     "v": "MBP",
+     "start": 53.561,
+     "end": 53.63
+    },
+    {
+     "v": "AA",
+     "start": 53.63,
+     "end": 53.758
+    },
+    {
+     "v": "EE",
+     "start": 53.758,
+     "end": 53.827
+    },
+    {
+     "v": "AA",
+     "start": 53.827,
+     "end": 53.955
+    },
+    {
+     "v": "EE",
+     "start": 53.955,
+     "end": 54.024
+    }
+   ]
+  },
+  {
+   "id": 146,
+   "line": 16,
+   "text": "And",
+   "start": 54.322,
+   "end": 54.516,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 54.322,
+     "end": 54.416
+    },
+    {
+     "v": "EE",
+     "start": 54.416,
+     "end": 54.466
+    },
+    {
+     "v": "EE",
+     "start": 54.466,
+     "end": 54.516
+    }
+   ]
+  },
+  {
+   "id": 147,
+   "line": 16,
+   "text": "the",
+   "start": 54.516,
+   "end": 54.622,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 54.516,
+     "end": 54.553
+    },
+    {
+     "v": "AA",
+     "start": 54.553,
+     "end": 54.622
+    }
+   ]
+  },
+  {
+   "id": 148,
+   "line": 16,
+   "text": "train",
+   "start": 54.622,
+   "end": 54.995,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 54.622,
+     "end": 54.699
+    },
+    {
+     "v": "OO",
+     "start": 54.699,
+     "end": 54.775
+    },
+    {
+     "v": "EE",
+     "start": 54.775,
+     "end": 54.918
+    },
+    {
+     "v": "EE",
+     "start": 54.918,
+     "end": 54.995
+    }
+   ]
+  },
+  {
+   "id": 149,
+   "line": 16,
+   "text": "whispers:",
+   "start": 54.995,
+   "end": 55.608,
+   "visemes": [
+    {
+     "v": "OO",
+     "start": 54.995,
+     "end": 55.074
+    },
+    {
+     "v": "EE",
+     "start": 55.074,
+     "end": 55.222
+    },
+    {
+     "v": "EE",
+     "start": 55.222,
+     "end": 55.302
+    },
+    {
+     "v": "MBP",
+     "start": 55.302,
+     "end": 55.381
+    },
+    {
+     "v": "OO",
+     "start": 55.381,
+     "end": 55.529
+    },
+    {
+     "v": "EE",
+     "start": 55.529,
+     "end": 55.608
+    }
+   ]
+  },
+  {
+   "id": 150,
+   "line": 16,
+   "text": "good",
+   "start": 55.788,
+   "end": 55.999,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 55.788,
+     "end": 55.842
+    },
+    {
+     "v": "OO",
+     "start": 55.842,
+     "end": 55.945
+    },
+    {
+     "v": "EE",
+     "start": 55.945,
+     "end": 55.999
+    }
+   ]
+  },
+  {
+   "id": 151,
+   "line": 16,
+   "text": "morning.",
+   "start": 55.999,
+   "end": 56.64,
+   "visemes": [
+    {
+     "v": "MBP",
+     "start": 55.999,
+     "end": 56.082
+    },
+    {
+     "v": "AA",
+     "start": 56.082,
+     "end": 56.237
+    },
+    {
+     "v": "OO",
+     "start": 56.237,
+     "end": 56.32
+    },
+    {
+     "v": "EE",
+     "start": 56.32,
+     "end": 56.402
+    },
+    {
+     "v": "EE",
+     "start": 56.402,
+     "end": 56.557
+    },
+    {
+     "v": "EE",
+     "start": 56.557,
+     "end": 56.64
+    }
+   ]
+  },
+  {
+   "id": 152,
+   "line": 16,
+   "text": "You're",
+   "start": 56.82,
+   "end": 56.991,
+   "visemes": [
+    {
+     "v": "EE",
+     "start": 56.82,
+     "end": 56.864
+    },
+    {
+     "v": "OO",
+     "start": 56.864,
+     "end": 56.947
+    },
+    {
+     "v": "OO",
+     "start": 56.947,
+     "end": 56.991
+    }
+   ]
+  },
+  {
+   "id": 153,
+   "line": 16,
+   "text": "late.",
+   "start": 56.991,
+   "end": 57.498,
+   "visemes": [
+    {
+     "v": "LTH",
+     "start": 56.991,
+     "end": 57.122
+    },
+    {
+     "v": "EE",
+     "start": 57.122,
+     "end": 57.367
+    },
+    {
+     "v": "EE",
+     "start": 57.367,
+     "end": 57.498
+    }
+   ]
+  },
+  {
+   "id": 154,
+   "line": 16,
+   "text": "Comment",
+   "start": 57.678,
+   "end": 58.149,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 57.678,
+     "end": 57.739
+    },
+    {
+     "v": "AA",
+     "start": 57.739,
+     "end": 57.853
+    },
+    {
+     "v": "MBP",
+     "start": 57.853,
+     "end": 57.914
+    },
+    {
+     "v": "EE",
+     "start": 57.914,
+     "end": 58.027
+    },
+    {
+     "v": "EE",
+     "start": 58.027,
+     "end": 58.088
+    },
+    {
+     "v": "EE",
+     "start": 58.088,
+     "end": 58.149
+    }
+   ]
+  },
+  {
+   "id": 155,
+   "line": 16,
+   "text": "alive.",
+   "start": 58.149,
+   "end": 58.65,
+   "visemes": [
+    {
+     "v": "AA",
+     "start": 58.149,
+     "end": 58.312
+    },
+    {
+     "v": "LTH",
+     "start": 58.312,
+     "end": 58.4
+    },
+    {
+     "v": "AA",
+     "start": 58.4,
+     "end": 58.563
+    },
+    {
+     "v": "FV",
+     "start": 58.563,
+     "end": 58.65
+    }
+   ]
+  }
+ ]
+}
