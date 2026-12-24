@@ -32,6 +32,18 @@ test('camera: <= 2 degrees per frame inside a shot, moving in >= 75% of frames',
   }
   assert.ok(moving / t.frames >= 0.75, `${moving / t.frames}`);
 });
+test('framing: no face or sign is half in the picture at a cut, and never for more than 0.75 s inside a shot', () => {
+  for (const s of shots.filter((x) => x.interior)) {
+    let run = 0;
+    for (let f = s.from; f < s.to; f++) {
+      const cam = cameraAt(f), p = story.pose(f), head = SEAT.hipX - Math.sin(p.lean + p.sway) * HIP_TO_HEAD;
+      const half = ([l, r, y]: number[]) => { const a = new THREE.Vector3(l, y, 0).project(cam), b = new THREE.Vector3(r, y, 0).project(cam); return Math.abs(a.y) < 1 && b.x > -1 && a.x < 1 && !(a.x >= -1 && b.x <= 1); };
+      const cut = [[head - 1.12 * R, head + 1.12 * R, 1.43], [0.41, 0.87, 1.1], ...(s.name === 'minus forty' ? [] : [[0.44, 1.05, 1.55]])].some(half); // hero, clock, sign (hidden in the thermometer shot)
+      run = cut ? run + 1 : 0;
+      assert.ok(!(cut && (f === s.from || f === s.to - 1)), `${s.name}: cut in half at frame ${f}`); assert.ok(run <= 30, `${s.name}: ${run} frames, up to ${f}`);
+    }
+  }
+});
 test('captions: 1-3 words, no overlap, at least 5 frames on screen, all words shown', () => {
   const c = captionChunks(t);
   assert.equal(c.map((x) => x.text).join(' '), t.words.map((w) => w.text).join(' '));

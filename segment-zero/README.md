@@ -17,10 +17,12 @@ GPU না থাকলে render কমান্ডের শেষে `-- --gl
 
 ## নিজের কণ্ঠ বসানো
 
-1. `data/script.json`-এর লেখা হুবহু পড়ে `out/audio/voice.wav` নামে রাখুন।
-2. শব্দের সময়ের JSON বানান (Whisper বা অন্য aligner): `[{"word":"This","start":0.05,"end":0.21}, ...]`
-3. চালান: `npm run timing -- --aligned out/audio/আপনার_ফাইল.json`। কণ্ঠ আর script না মিললে কোন শব্দে গরমিল, তা জানিয়ে থেমে যাবে।
+1. `data/script.json`-এর লেখা হুবহু পড়ে রেকর্ড করুন (ইংরেজিতে)।
+2. চালান: `npm run voice -- আপনার_রেকর্ডিং.wav`। এটা লম্বা বিরতি ছোট করে, দৈর্ঘ্য মেলায় আর প্রতিটা শব্দের সময় বের করে। ইন্টারনেট লাগে না।
+3. চালান: `npm run timing -- --aligned out/audio/aligned.json`। কণ্ঠ আর script না মিললে কোন শব্দে গরমিল, তা জানিয়ে থেমে যাবে।
 4. `npm run scratch` আর চালাবেন না, ওটা `voice.wav` মুছে রোবট কণ্ঠ বসায়।
+
+ডেমো ভিডিওর কণ্ঠ `voice/narration.flac`-এ আছে। ওটা দিয়ে শুরু করতে ২ নম্বর ধাপে `npm run voice -- voice/narration.flac` চালান।
 
 নিজের মিউজিক চাইলে `out/audio/music.wav` নামে রাখুন।
 
@@ -42,4 +44,4 @@ GPU না থাকলে render কমান্ডের শেষে `-- --gl
 | `src/engine/showcase.ts` | ধাতু আর ভিড়ের পরীক্ষার ছবি |
 | `src/engine/presets.ts` | NIGHT_SNOW ও DAY_AUTUMN |
 | `tools/` | কণ্ঠের সময়, সাউন্ড মিক্স, QA |
-| `tests/` | ১৫টি স্বয়ংক্রিয় পরীক্ষা |
+| `tests/` | ১৬টি স্বয়ংক্রিয় পরীক্ষা |

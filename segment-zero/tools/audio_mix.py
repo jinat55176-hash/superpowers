@@ -31,7 +31,7 @@ for c in T["cues"]:
     if k == "tick":
         for i in range(int((until(s) - s) / .4)): put(sfx, ring([1900, 2850], .08, 60), s + i * .4, .25, .3)
     elif k == "bell":
-        for i in range(int((until(s) - s) / .065)): put(sfx, ring([2350 + 260 * (i % 2), 3920, 5230], .12, 26), s + i * .065, .17, .3)
+        for i in range(int((until(s) - s) / .065)): put(sfx, ring([2350 + 260 * (i % 2), 3920, 5230], .12, 26), s + i * .065, .11, .3)
     elif k == "brake":
         d = min(2.6, until(s) - s); t = tt(d); sq = np.sin(2 * np.pi * (2300 * t - 170 * t * t) + 3 * np.sin(2 * np.pi * 31 * t)) * .35 + noise(d, 1500, 6000) * .6; put(sfx, env(sq, .12, d * .6), s, .3)
     elif k == "horn":

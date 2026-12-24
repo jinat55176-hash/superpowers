@@ -2,3 +2,4 @@ numpy
 pillow
 imageio-ffmpeg
 espeakng-loader
+pocketsphinx>=5.0

@@ -1,4 +1,4 @@
-# SEGMENT ZERO: ফাইনাল মাস্টার প্রম্পট (V2.2)
+# SEGMENT ZERO: ফাইনাল মাস্টার প্রম্পট (V2.3)
 
 **কীভাবে ব্যবহার করবেন**
 
@@ -8,7 +8,7 @@
 
 ফাইল সাইজের কোনো সীমা নেই।
 
-**এই সংস্করণে নতুন:** আসল ধাতুর চকচকে ভাব (সেকশন ৬), ঘন ও সুন্দর ব্যাকগ্রাউন্ড (সেকশন ৭), এক সিনে একই চেহারার দুজন নেই আর কোনো ওয়াটারমার্ক নেই (সেকশন ৮)।
+**এই সংস্করণে নতুন:** আসল ধাতুর চকচকে ভাব (সেকশন ৬), ঘন ও সুন্দর ব্যাকগ্রাউন্ড (সেকশন ৭), এক সিনে একই চেহারার দুজন নেই আর কোনো ওয়াটারমার্ক নেই (সেকশন ৮)। V2.3-এ যোগ হয়েছে: আসল কণ্ঠ বসানোর সহজ কমান্ড, আর কেউ যেন ফ্রেমে অর্ধেক কাটা না থাকে সেই নিয়ম।
 
 ===== PROMPT START =====
 
@@ -167,6 +167,7 @@ The hero is a tree of flat inked cards with joints. He is not one static picture
 - No whip pans, no random zooms, no fades between shots.
 - Mix close-up, two-shot and wide outside shots. Never use the same framing twice in a row.
 - At the start and end of every shot, no face or sign is cut in half by the frame edge. A caption never covers a sign or a face.
+- When the camera opens from a close-up to a wide shot, start the move on a story word and finish it in about 30 frames. Nobody stays half in the picture for more than 0.75 seconds. `npm test` checks this.
 
 ## 12. LIGHT AND FINISH
 
@@ -195,7 +196,8 @@ The hero is a tree of flat inked cards with joints. He is not one static picture
 - Voice is always on top. Music and effects go down when the voice speaks (sidechain).
 - Every effect starts on its cue word and matches something visible. Nothing plays without a reason.
 - Final mix: -14 LUFS (plus or minus 1), true peak at or below -1 dBTP.
-- Voice: the user's own recording or a licensed voice, saved as `out/audio/voice.wav`, with word times in a JSON file.
+- Voice: the user's own recording or a licensed voice, read word for word from `data/script.json`. `npm run voice -- RECORDING` shortens long pauses, fits it to the length and finds the time of every word.
+- On average the voice is at least 10 dB louder than the music and effects under it.
 
 ## 16. WORK ORDER: 4 gates
 

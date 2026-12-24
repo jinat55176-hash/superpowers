@@ -5,6 +5,7 @@
   "type": "module",
   "scripts": {
     "timing": "node tools/make_timing.mjs",
+    "voice": "python3 tools/align_voice.py",
     "scratch": "python3 tools/scratch_voice.py && node tools/make_timing.mjs --aligned out/audio/voice_words.json",
     "studio": "remotion studio",
     "typecheck": "tsc --noEmit",
