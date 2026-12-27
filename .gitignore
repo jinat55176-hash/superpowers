@@ -17,3 +17,6 @@ __pycache__/
 *.pyc
 *.pyo
 .pytest_cache/
+
+# NYC Viewport Extreme - generated test artifacts (kept out of git)
+out/
